@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshBook Design Preview</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .card-shadow { box-shadow: 0 4px 20px rgba(0,0,0,0.08); }
+        .primary-500 { color: #0ea5e9; }
+        .bg-primary-50 { background-color: #f0f9ff; }
+        .bg-primary-600 { background-color: #0284c7; }
+        .border-primary-300 { border-color: #7dd3fc; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+    <!-- Header -->
+    <header class="sticky top-0 bg-white border-b px-6 py-4 flex justify-between items-center">
+        <div class="flex items-center gap-2 text-xl font-bold">
+            <i class="fas fa-cut primary-500"></i>
+            <span>Fresh<span class="text-blue-600">Book</span></span>
+        </div>
+        <nav class="hidden md:flex gap-6">
+            <a href="#" class="font-medium hover:text-blue-600">Hem</a>
+            <a href="#" class="font-medium hover:text-blue-600">Bokning</a>
+            <a href="#" class="font-medium hover:text-blue-600">Admin</a>
+            <button class="bg-blue-600 text-white px-5 py-2 rounded-lg font-medium">Logga in</button>
+        </nav>
+        <button class="md:hidden"><i class="fas fa-bars text-2xl"></i></button>
+    </header>
+
+    <!-- Hero -->
+    <section class="bg-gradient-to-br from-blue-50 to-white py-16 px-6 text-center">
+        <h1 class="text-4xl md:text-5xl font-bold max-w-3xl mx-auto">
+            Din professionella hemsida & bokningssystem
+            <span class="block text-blue-600 mt-2">för frisörer</span>
+        </h1>
+        <p class="text-xl text-gray-600 max-w-2xl mx-auto mt-6">
+            Slipp Bokadirekts höga avgifter. Få en snygg hemsida, ett enkelt bokningssystem och spar tusentals kronor i månaden.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center mt-10">
+            <button class="bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold text-lg hover:bg-blue-700">
+                Prova bokningswidgeten
+            </button>
+            <button class="border-2 border-blue-600 text-blue-600 px-8 py-3 rounded-lg font-semibold text-lg hover:bg-blue-50">
+                Se pris & börja spara
+            </button>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="py-16 px-6 max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-12">Varför välja FreshBook?</h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="bg-white p-6 rounded-xl card-shadow border">
+                <i class="fas fa-cut text-3xl text-blue-500 mb-4"></i>
+                <h3 class="text-xl font-bold mb-2">Enkel bokning</h3>
+                <p class="text-gray-600">Kunder bokar direkt via din hemsida eller Instagram – inga mellanhänder.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl card-shadow border">
+                <i class="fas fa-clock text-3xl text-blue-500 mb-4"></i>
+                <h3 class="text-xl font-bold mb-2">Sparar tid</h3>
+                <p class="text-gray-600">Automatiska påminnelser och bekräftelser. Mindre administration för dig.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl card-shadow border">
+                <i class="fas fa-calendar-alt text-3xl text-blue-500 mb-4"></i>
+                <h3 class="text-xl font-bold mb-2">Smart kalender</h3>
+                <p class="text-gray-600">Se alla bokningar på ett ställe, blockera lediga tider, hantera avbokningar.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl card-shadow border">
+                <i class="fas fa-check-circle text-3xl text-blue-500 mb-4"></i>
+                <h3 class="text-xl font-bold mb-2">Inga procentavgifter</h3>
+                <p class="text-gray-600">Fast månadskostnad – du behåller hela kakan när kunden betalar på plats.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Widget Preview -->
+    <section class="bg-gray-100 py-16 px-6">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-6">Så här enkelt kan dina kunder boka</h2>
+            <p class="text-gray-600 text-center mb-10">Widgeten passar in på din hemsida eller kan länkas direkt från Instagram.</p>
+            <div class="bg-white p-8 rounded-2xl card-shadow">
+                <div class="flex items-center gap-2 mb-6">
+                    <i class="fas fa-calendar text-blue-500"></i>
+                    <h3 class="text-2xl font-bold">Boka tid</h3>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6">
+                    <div class="border border-blue-300 bg-blue-50 p-4 rounded-lg">
+                        <div class="font-bold">Damklippning</div>
+                        <div class="text-sm text-gray-600"><i class="fas fa-clock mr-1"></i> 45 min</div>
+                        <div class="font-bold mt-2">450 kr</div>
+                    </div>
+                    <div class="border border-gray-300 p-4 rounded-lg hover:border-blue-300">
+                        <div class="font-bold">Herrklippning</div>
+                        <div class="text-sm text-gray-600"><i class="fas fa-clock mr-1"></i> 30 min</div>
+                        <div class="font-bold mt-2">350 kr</div>
+                    </div>
+                    <div class="border border-gray-300 p-4 rounded-lg hover:border-blue-300">
+                        <div class="font-bold">Barnklippning</div>
+                        <div class="text-sm text-gray-600"><i class="fas fa-clock mr-1"></i> 30 min</div>
+                        <div class="font-bold mt-2">300 kr</div>
+                    </div>
+                    <div class="border border-gray-300 p-4 rounded-lg hover:border-blue-300">
+                        <div class="font-bold">Färg & klipp</div>
+                        <div class="text-sm text-gray-600"><i class="fas fa-clock mr-1"></i> 90 min</div>
+                        <div class="font-bold mt-2">950 kr</div>
+                    </div>
+                </div>
+                <div class="grid md:grid-cols-2 gap-6 mb-6">
+                    <div>
+                        <label class="block font-medium mb-2">Datum</label>
+                        <input type="date" class="w-full p-3 border rounded-lg" value="2026-03-15">
+                    </div>
+                    <div>
+                        <label class="block font-medium mb-2">Tid</label>
+                        <div class="grid grid-cols-4 gap-2">
+                            <button class="py-2 bg-blue-600 text-white rounded border">09:00</button>
+                            <button class="py-2 border rounded hover:bg-gray-50">10:00</button>
+                            <button class="py-2 border rounded hover:bg-gray-50">11:00</button>
+                            <button class="py-2 border rounded hover:bg-gray-50">12:00</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="mb-6">
+                    <h4 class="font-bold mb-4 flex items-center gap-2"><i class="fas fa-user"></i> Dina uppgifter</h4>
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <input type="text" placeholder="Namn" class="p-3 border rounded-lg">
+                        <input type="email" placeholder="E‑post" class="p-3 border rounded-lg">
+                    </div>
+                    <input type="tel" placeholder="Telefon" class="p-3 border rounded-lg w-full mt-4">
+                </div>
+                <div class="bg-gray-50 p-4 rounded-lg border mb-6">
+                    <h4 class="font-bold mb-2">Sammanfattning</h4>
+                    <div class="flex justify-between">
+                        <div>
+                            <div class="font-medium">Damklippning</div>
+                            <div class="text-gray-600">2026‑03‑15 kl 09:00</div>
+                        </div>
+                        <div class="font-bold text-lg">450 kr</div>
+                    </div>
+                </div>
+                <button class="w-full bg-blue-600 text-white py-4 rounded-lg font-bold text-lg hover:bg-blue-700">
+                    Boka nu
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admin Panel Preview -->
+    <section class="py-16 px-6 max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-12">Admin‑panel – hantera enkelt</h2>
+        <div class="bg-white rounded-xl card-shadow overflow-hidden">
+            <div class="p-6 border-b">
+                <h3 class="text-2xl font-bold">Kommande bokningar</h3>
+                <p class="text-gray-600">Alla bokningar de närmaste dagarna</p>
+            </div>
+            <div class="overflow-x-auto">
+                <table class="w-full">
+                    <thead class="bg-gray-50">
+                        <tr>
+                            <th class="text-left p-4 font-semibold">Kund</th>
+                            <th class="text-left p-4 font-semibold">Tjänst</th>
+                            <th class="text-left p-4 font-semibold">Tid</th>
+                            <th class="text-left p-4 font-semibold">Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-t">
+                            <td class="p-4">Anna Andersson</td>
+                            <td class="p-4">Damklippning</td>
+                            <td class="p-4">2026‑03‑15 10:00</td>
+                            <td class="p-4"><span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">✅ Bekräftad</span></td>
+                        </tr>
+                        <tr class="border-t">
+                            <td class="p-4">Erik Berg</td>
+                            <td class="p-4">Herrklippning</td>
+                            <td class="p-4">2026‑03‑15 11:30</td>
+                            <td class="p-4"><span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-sm">⏳ Väntar</span></td>
+                        </tr>
+                        <tr class="border-t">
+                            <td class="p-4">Maria Lund</td>
+                            <td class="p-4">Färg & klipp</td>
+                            <td class="p-4">2026‑03‑15 13:00</td>
+                            <td class="p-4"><span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">✅ Bekräftad</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="p-6 border-t">
+                <button class="bg-blue-600 text-white px-6 py-3 rounded-lg font-medium">Exportera alla bokningar</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12 px-6">
+        <div class="max-w-6xl mx-auto text-center">
+            <h3 class="text-2xl font-bold mb-6">Redo att börja spara?</h3>
+            <p class="text-xl mb-10 max-w-2xl mx-auto">
+                Få din egen hemsida och bokningssystem från 1 999 kr/mån – inga procentavgifter, ingen bindningstid.
+            </p>
+            <button class="bg-white text-blue-700 px-10 py-4 rounded-xl font-bold text-lg hover:bg-gray-100">
+                Boka demo & se exakt hur mycket du sparar
+            </button>
+            <div class="border-t mt-12 pt-8 text-gray-400 text-sm">
+                &copy; 2026 FreshBook. Alla rättigheter förbehållna.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
